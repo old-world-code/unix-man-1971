@@ -16,3 +16,7 @@ pdf/$(MANUAL):
 		printf '%s\n' 'Manual checksum mismatch.' >&2; exit 1; \
 	fi; \
 	mv "$$download" "$@"
+
+
+.PHONY: db
+db: ; @cat -- README.md
